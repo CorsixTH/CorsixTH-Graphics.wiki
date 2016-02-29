@@ -1,3 +1,7 @@
+#### Promotional videos
+
+For Youtube/social media not in-game. We wish to have videos for each release, ready on the day, showing the game and major new features.
+
 #### Opening Movie
 
 As a bonus, the opening movie can now be seen when starting the game. You can opt to disable this in the config.txt or by pressing the spacebar when the movie starts.
